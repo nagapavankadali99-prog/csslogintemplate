@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">     
+       
+    <title>LoginPage</title>
+    <style>
+        body {
+            background-image: url("https://media.istockphoto.com/id/1359164993/photo/maroon-bells-during-a-vibrant-sunset.jpg?s=612x612&w=0&k=20&c=iqK7-GcmRqohZGdfgtev4OE5-kA9z1JrEpKA5uyyUvs=");
+            background-repeat: no-repeat;
+            background-size: cover;
+            color: white;
+            
+        
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "width" 100;
+
+            
+}
+        
+
+        nav {
+            margin: 0%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 250px;
+
+
+        }
+
+        .rightside-content {
+            display: flex;
+            flex-direction: row;
+            gap: 40px;
+            align-items: center;
+            font-size: 10px;
+
+
+
+        }
+
+        .rightside-content a {
+            text-decoration: none;
+            color: white;
+        }
+
+        .leftside-content {
+
+            font-size: 10px;
+        }
+
+        select {
+            padding: 2px;
+            color: white;
+            background-color: inherit;
+            border: none;
+            font-size: 10px;
+
+        }
+
+        .buynow {
+            display: flex;
+            align-items: center;
+            padding: 0px 20px;
+            border-radius: 27px;
+            background-color: #ff5722;
+            font-size: 10px;
+            border: none;
+            color: white;
+
+
+        }
+
+        form {
+            background: linear-gradient(0deg in oklch, oklch(26.77% 0.0758 266.48) 0.0%, oklch(28.08% 0.0791 265.60) 3.2%, oklch(29.83% 0.0836 263.96) 6.5%, oklch(31.91% 0.0890 261.84) 9.7%, oklch(34.25% 0.0950 259.51) 12.9%, oklch(36.73% 0.1014 257.26) 16.1%, oklch(39.28% 0.1079 255.36) 19.4%, oklch(41.80% 0.1141 254.09) 22.6%, oklch(44.20% 0.1198 253.74) 25.8%, oklch(46.39% 0.1247 254.58) 29.0%, oklch(48.28% 0.1285 256.89) 32.3%, oklch(49.80% 0.1312 260.91) 35.5%, oklch(51.05% 0.1330 266.57) 38.7%, oklch(52.09% 0.1341 273.60) 41.9%, oklch(52.97% 0.1347 281.72) 45.2%, oklch(53.76% 0.1348 290.65) 48.4%, oklch(54.50% 0.1345 300.14) 51.6%, oklch(55.26% 0.1341 309.90) 54.8%, oklch(56.09% 0.1335 319.66) 58.1%, oklch(57.04% 0.1329 329.15) 61.3%, oklch(58.17% 0.1325 338.10) 64.5%, oklch(59.54% 0.1322 346.32) 67.7%, oklch(61.21% 0.1318 354.74) 71.0%, oklch(63.11% 0.1312 3.52) 74.2%, oklch(65.18% 0.1305 12.46) 77.4%, oklch(67.33% 0.1297 21.36) 80.6%, oklch(69.50% 0.1289 30.02) 83.9%, oklch(71.61% 0.1280 38.26) 87.1%, oklch(73.59% 0.1272 45.86) 90.3%, oklch(75.35% 0.1264 52.63) 93.5%, oklch(76.83% 0.1258 58.37) 96.8%, oklch(77.95% 0.1254 62.88) 100.0%);           
+            width: 30%;
+            margin: auto;
+            margin-top: 50px;
+            border-radius: 10px;
+            padding: 25px;
+        }
+
+        .form-inputs {
+            margin: 15px;
+        }
+
+        .form-inputs a{
+            text-decoration: none;
+            color:rgb(255, 87, 34)
+        }
+        .form-inputs button{
+            width: 100%;
+            padding: 10px 10px;
+            border-radius: 50px;
+            border: none;
+            background-color: #ff5722;
+            color: white;
+            margin-bottom: 5px;
+        }
+
+
+        .input-fields {
+            display: flex;
+            align-items: center;
+            background-color: white;
+            padding: 8px;
+            margin-top: 5px;
+            border-radius: 2px;
+        }
+
+        .input-fields input {
+            width: 80%;
+            
+            flex: 1;
+            border: none;
+            outline: none
+        }
+
+        .input-fields i {
+            color: grey;
+        }
+
+        .title {
+            text-align: center;
+                    }
+        .title p{
+            margin-bottom: 30px;
+        }                 
+        
+        .gender
+            { margin-bottom: 5px;
+
+        }
+        footer{
+            text-align: center;
+        }
+
+        span{
+            color: #ff5722;
+        }
+
+
+
+        
+    </style>
+</head>
+
+<body>
+    <nav>
+        <div class="leftside-content">
+            <h2>PAPER KIT 2 PRO</h2>
+        </div>
+        <div class="rightside-content">
+            <a href="">DOCUMENTATION</a>
+            <a href="">COMPONENTS</a>
+            <select class="select" id="">
+                <option value="">SECTIONS</option>
+                <option value="select1">1</option>
+                <option value="select2">2</option>
+            </select>
+
+            <select name="" id="">
+                <option value="">EXAMPLES</option>
+                <option value="select1">1</option>
+                <option value="select2">2</option>
+            </select>
+            <button class="buynow">
+
+                <div><i class="fa-solid fa-cart-shopping"></i> </div>
+                <div>
+                    <p>BUY NOW</p>
+                </div>
+            </button>
+
+
+
+
+        </div>
+    </nav>
+
+    <form action="" class="form-container">
+        <div class="title">
+            <h2 class="account">Create Your Account</h2>
+            <p>Join us and get started today</p>
+        </div>
+
+        <div class="form-inputs">
+
+            <div>
+                <label for="name">Full Name</label>
+                <div class="input-fields">
+                    <i class="fa-solid fa-user"></i>
+                    <input type="text" placeholder="Enter your full name" id="name">
+                </div>
+            </div>
+
+
+
+        </div>
+
+        <div class="form-inputs">
+
+            <div>
+                <label for="">Email Address</label>
+                <div class="input-fields">
+                    <i class="fa-solid fa-envelope"></i>
+                    <input type="email" placeholder="Enter your email">
+                </div>
+            </div>
+
+        </div>
+
+        <div class="form-inputs">
+            <div>
+                <label for="">Password</label>
+                <div class="input-fields">
+                    <i class="fa-solid fa-lock"></i>
+                    <input type="password" placeholder="Create your password">
+                    <i class="fa-solid fa-eye"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="form-inputs">
+            <div>
+                <label for="">Confirm Password</label>
+                <div class="input-fields">
+                    <i class="fa-solid fa-lock"></i>
+                    <input type="password" placeholder="Confirm your password">
+                    <i class="fa-solid fa-eye"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="form-inputs">
+            <div class="gender"><label for="">Gender</label></div>
+
+            <input type="radio" id="male" name="gender">
+            <label for="male">Male</label>
+
+
+            <input type="radio" id="female" name="gender">
+            <label for="male">Female</label>
+
+            <input type="radio" id="other" name="gender">
+            <label for="male">Other</label>
+
+
+
+
+
+        </div>
+
+        <div class="form-inputs">
+            <div>
+                <label for="">Date of Birth</label>
+                <div class="input-fields">
+                    <i class="fa-solid fa-calendar"></i>
+                    <input type="text" placeholder="Select your date of birth">
+                </div>
+            </div>
+        </div>
+
+        <div class="form-inputs">
+
+            <div>
+                <label for="">Country</label>
+                <div class="input-fields">
+                    <i class="fa-solid fa-globe"></i>
+                    <select name="" id="" style="color: grey; font-size: 14px;">
+                        <option value="">Select your country</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <div class="form-inputs">
+            <div><input type="checkbox">I agree to the <a href="">Terms of Services</a> and <a href="">Privacy
+                    Policy</a></div>
+        </div>
+
+        <div class="form-inputs">
+            <button>REGISTER NOW</button><br>
+            <p align="center"> Already have an account? <a href="">LOGIN</a> </p>
+        </div>
+
+
+    </form>
+
+    <footer>
+        <h5>©2019,MADE WITH <span>❤︎</span> BY CREATIVE TIM</h5>
+    </footer>
+
+</body>
+
+</html>
